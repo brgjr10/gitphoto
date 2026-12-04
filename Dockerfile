@@ -1,7 +1,7 @@
 # Chromium needs a larger /dev/shm than the 64 MB default, which the compose
 # file provides via shm_size. --no-sandbox is required because the container
 # runs without user-namespace privileges.
-FROM node:22-bookworm-slim
+FROM node:26-bookworm-slim
 
 ENV NODE_ENV=production \
     PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
